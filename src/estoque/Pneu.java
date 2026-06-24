@@ -9,7 +9,8 @@ public class Pneu extends Produto {
 		this.precoVenda = precoCusto * 3;
 	}
 
-	public Double getValorVenda() {
+	@Override
+	public Double getPrecoVenda() {
 		return precoVenda;
 	}	
 	

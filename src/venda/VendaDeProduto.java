@@ -1,8 +1,6 @@
 package venda;
 
-import estoque.Bateria;
 import estoque.Estoque;
-import estoque.Pneu;
 import estoque.Produto;
 import oficina.Servico;
 
@@ -21,13 +19,7 @@ public class VendaDeProduto {
 
 		if(quantidade <= prod.getQuantidade()) {
 			prod.setQuantidade(prod.getQuantidade() - quantidade);
-		
-			if(produto instanceof Pneu pneu) {
-				receitaTotal += pneu.getValorVenda() * quantidade;
-			} else if (produto instanceof Bateria bateria) {
-				receitaTotal += bateria.getValorVenda() * quantidade;
-			}
-			
+			receitaTotal += produto.getPrecoVenda() * quantidade;			
 			qtdeVenda++;
 						
 		} else {

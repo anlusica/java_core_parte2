@@ -9,7 +9,8 @@ public class Bateria extends Produto {
 		this.precoVenda = precoCusto * 2;
 	}
 
-	public Double getValorVenda() {
+	@Override
+	public Double getPrecoVenda() {
 		return precoVenda;
 	}	
 	

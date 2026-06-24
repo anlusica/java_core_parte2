@@ -1,6 +1,6 @@
 package estoque;
 
-public class Produto {
+public abstract class Produto {
 	
 	private Integer codigo;
 	private Double precoCusto;
@@ -12,6 +12,8 @@ public class Produto {
 		this.quantidade = quantidade;
 	}
 
+	public abstract Double getPrecoVenda();
+	
 	public Integer getCodigo() {
 		return codigo;
 	}
